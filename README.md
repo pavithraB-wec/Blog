@@ -1,3 +1,5 @@
+<img width="1240" height="1019" alt="blog-fsdl3" src="https://github.com/user-attachments/assets/a946436c-23f3-4408-9d0d-8f2687e79cc8" />
+
 # Inkwell - Lightweight Blogging Platform
 
 Inkwell is a full-stack blogging app built with Node.js, Express, MongoDB, and a vanilla HTML/CSS/JS frontend. It includes authentication, post management, likes, comments, search, and a responsive refreshed UI.
